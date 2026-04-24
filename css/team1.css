@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Pretendard", sans-serif;
+}
+body {
+  height: 100vh; /* 화면 꽉 채움 */
+
+  background-size: cover; /* 꽉 채움 */
+  background-position: center; /* 가운데 정렬 */
+  background-repeat: no-repeat;
+}
+
+/* 나머지 페이지 */
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+
+html {
+  scroll-snap-type: y mandatory;
+}
+
+section {
+  scroll-snap-align: start;
+}
+
+
+/* s1 배경 이미지 설정 보완 */
+.s1 {
+  background-image: url("../image/스크린샷_24-4-2026_14144_.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+
+
+.s2 {
+  background-image: url("../image/이가은.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s3 {
+  background-image: url("../image/가.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s4 {
+  background-image: url("../image/은.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s5 {
+  background-image: url("../image/장우진.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s6 {
+  background-image: url("../image/야.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s7 {
+  background-image: url("../image/9.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s8 {
+  background-image: url("../image/8.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s9 {
+  background-image: url("../image/7.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s10 {
+  background-image: url("../image/바.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s11 {
+  background-image: url("../image/보.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s12 {
+  background-image: url("../image/멍.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s13 {
+  background-image: url("../image/청.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s14 {
+  background-image: url("../image/이.jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s15 {
+  background-image: url("../image/야\ \(2\).jpeg");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.s16 .video-container {
+  position: relative;
+  width: 100vw;   /* 화면 너비 100% */
+  height: 100vh;  /* 화면 높이 100% */
+  overflow: hidden;
+}
+
+.s16 .video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}

@@ -1,0 +1,295 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Pretendard", sans-serif;
+}
+body {
+  background: #f5f7fb;
+  color: #222;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: white;
+    padding: 18px, 0;
+    border-bottom: 1px solid #eee;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-inner a{
+  text-decoration: none;
+}
+
+.logo{
+  font-weight: 700;
+  font-size: 18px;
+  color: #111;
+}
+.logo span {
+  color: #2563eb;
+}
+
+.menu a{
+   margin-left: 28px;
+   text-decoration: none;
+   color: #555;
+   font-size: 14px;
+   transition: 0.2s;
+}
+
+.menu a:hover {
+  color: #2563eb;
+}
+
+.hero {
+  padding-top: 140px;
+  padding-bottom: 100px;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 800px;
+}
+.badge {
+  display: inline-block;
+  background: #e7efff;
+  color: #2563eb;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  font-weight: 800px;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 10px;
+}
+
+.primary {
+  background: black;
+  color: white;
+}
+
+.secondary {
+  background: white;
+  border: 1px solid #ddd
+}
+
+.about {
+  padding: 80px 0;
+}
+
+.about-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.about img {
+   width: 100%;
+   border-radius: 20px;
+}
+
+.card-box {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.bold{
+  font-weight: 800;
+}
+
+/* Portfoilio */
+.portfolio {
+  padding: 80px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.portfolio-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-50px);
+}
+
+.portfolio-card img {
+  width: 100%;
+}
+
+.portfolio h3 {
+  padding: 10px;
+  text-align: center;
+}
+
+.portfolio-a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* ai */
+.ai {
+  background: #111;
+  color: white;
+  padding: 60px 0 ;
+}
+
+.ai-card {
+  background: #222;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.container h2 {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.ai-card a {
+  text-decoration: none;
+  color: white;
+}
+
+/* contact */
+.contact {
+  padding: 80px 0;
+}
+
+.contact-align-center{
+   text-align: center;
+}
+/* video page부분 */
+.video-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.bg-video {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  transform: translate(-50,-50);
+}
+
+.video-controls{
+  position: absolute;
+  top: 52%;
+  left: 45%;
+}
+
+.video-controls button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.video-controls button:hover{
+  background: #333;
+}
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic&display=swap');
+  </style>
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  display: inline-block;
+  line-height: 1;
+
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}
+.video-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80%;
+  max-width: 900px;
+  transform: translate(-50%, -50%);
+}
+
+.video-controls {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  z-index: 2;
+}
+
+.video-controls button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.video-controls button:hover {
+  background: #333;
+}

@@ -1,0 +1,338 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Pretendard", sans-serif;
+}
+body {
+  height: 100vh; /* 화면 꽉 채움 */
+
+  background-size: cover; /* 꽉 채움 */
+  background-position: center; /* 가운데 정렬 */
+  background-repeat: no-repeat;
+}
+
+/* 나머지 페이지 */
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+
+html {
+  scroll-snap-type: y mandatory;
+}
+
+section {
+  scroll-snap-align: start;
+}
+
+
+/* s1 배경 이미지 설정 보완 */
+.s1 {
+  background-image: url("../image/1장.png");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.title-text {
+  position: absolute;
+  top: 65%;
+  left: 23%; /* 살짝 왼쪽으로 당김 */
+  color: #6526ca;
+  font-size: clamp(120PX, 2.5vw, 120PX);
+  font-weight: 800;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+.step1 {
+  position: absolute;
+top: 77%;
+  left:23%;
+   font-size: clamp(65PX, 2.5vw, 65PX);
+  color: aliceblue;
+} 
+.step2 {
+  position: absolute;
+  top: 85%;
+  left: 24%;
+
+  color: aliceblue;
+}
+
+.s2 {
+  background-image: url("../image/캡처2.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s3 {
+  background-image: url("../image/일.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s4 {
+  background-image: url("../image/이.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s5 {
+  background-image: url("../image/삼.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s6 {
+  background-image: url("../image/사.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s7 {
+  background-image: url("../image/오.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s8 {
+  background-image: url("../image/육.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s9 {
+  background-image: url("../image/으ㅏ악.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s10 {
+  background-image: url("../image/칠.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s11 {
+  background-image: url("../image/팔.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+.s12 {
+  background-image: url("../image/구.PNG");
+  background-size: cover; /* 배경이 화면에 꽉 차도록 설정 */
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* ★중요: 화면 밖으로 삐져나가는 컨테이너를 숨김 */
+}
+
+/* 2. 텍스트와 배경을 하나로 묶어 강제로 16:9 비율을 유지하는 마법의 컨테이너 */
+.roadmap-container {
+  position: absolute;
+
+  /* ★핵심: 어떤 화면에서든 컨테이너가 16:9 비율을 유지하며 꽉 차게 만드는 공식 */
+  width: 100vw;
+  height: 56.25vw; /* 100vw * (9/16) */
+  min-height: 100vh;
+  min-width: 177.77vh; /* 100vh * (16/9) */
+}
+
+.s12 .video-container {
+  position: relative;
+  width: 100vw;   /* 화면 너비 100% */
+  height: 100vh;  /* 화면 높이 100% */
+  overflow: hidden;
+}
+
+.s12 .video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
